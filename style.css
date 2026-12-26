@@ -296,6 +296,9 @@ p {
 .highlight-item {
   padding: 2.5rem 2rem;
 }
+.highlight-item:hover{
+   transform: translateY(-4px);
+}
 
 .highlight-item:not(:first-child) {
   border-left: 1px solid var(--border);
