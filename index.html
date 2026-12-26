@@ -1,4 +1,4 @@
-!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -23,7 +23,7 @@
         <span class="brand-mark">M&amp;H</span>
         <span class="brand-name">Masala &amp; Hearth</span>
       </a>
-       <!-- Pure CSS Mobile Menu Toggle (No JavaScript needed!) -->
+      <!-- Pure CSS Mobile Menu Toggle (No JavaScript needed!) -->
       <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation menu">
       <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
         <span></span>
@@ -57,7 +57,7 @@
         <figure class="hero-media">
           <img src="assets/hero.jpg" alt="A sunlit dining table at Masala and Hearth with saffron butter curry, charred garlic naan, clay cups of masala chai, and chutneys">
           <figcaption class="hero-caption">
-            <span>Open Daily · 8:30 AM – 10:30 PM</span>
+            <span>Open Daily · From 8:30 AM</span>
             <span>C-Scheme, Jaipur</span>
           </figcaption>
         </figure>
@@ -80,7 +80,7 @@
           <p>Single-estate Assam chai poured hot into unglazed terracotta kulhads for earthy warmth.</p>
         </div>
       </div>
-       </section>
+    </section>
 
     <!-- ==================== MENU SECTION ==================== -->
     <section class="menu-section" id="menu">
@@ -99,7 +99,7 @@
             </span>
           </div>
         </div>
- <!--
+        <!--
           Pure CSS Filter Tabs using radio inputs + general sibling selector (~)
           Note: These inputs MUST sit right before .menu-panels in the HTML so CSS can control them.
         -->
@@ -109,20 +109,20 @@
         <input type="radio" name="menu-filter" id="filter-desserts" class="filter-input">
         <input type="radio" name="menu-filter" id="filter-drinks" class="filter-input">
 
-        <div class="filter-bar" role="tablist" aria-label="Filter menu by category">
-          <label for="filter-all" class="filter-tab" role="tab">All Dishes</label>
-          <label for="filter-starters" class="filter-tab" role="tab">Starters &amp; Chaat</label>
-          <label for="filter-mains" class="filter-tab" role="tab">Signature Mains</label>
-          <label for="filter-desserts" class="filter-tab" role="tab">Desserts</label>
-          <label for="filter-drinks" class="filter-tab" role="tab">Chai &amp; Drinks</label>
+        <div class="filter-bar" role="group" aria-label="Filter menu by category">
+          <label for="filter-all" class="filter-tab">All Dishes</label>
+          <label for="filter-starters" class="filter-tab">Starters &amp; Chaat</label>
+          <label for="filter-mains" class="filter-tab">Signature Mains</label>
+          <label for="filter-desserts" class="filter-tab">Desserts</label>
+          <label for="filter-drinks" class="filter-tab">Chai &amp; Drinks</label>
         </div>
 
         <div class="menu-panels">
- <!-- CATEGORY 1: STARTERS -->
+          <!-- CATEGORY 1: STARTERS -->
           <article class="menu-category" data-category="starters" id="starters">
             <div class="category-layout">
               <div class="category-media">
-                <img src="assets/starters.jpg" alt="Crispy papdi chaat topped with yogurt, pomegranate seeds, mint chutney, and fine sev on a matte ceramic plate">
+                <img src="assets/starters.jpg" loading="lazy" alt="Crispy papdi chaat topped with yogurt, pomegranate seeds, mint chutney, and fine sev on a matte ceramic plate">
               </div>
 
               <div class="category-content">
@@ -134,7 +134,7 @@
                 <ul class="menu-list">
                   <li class="menu-item">
                     <div class="item-top">
-                      <span class="diet-icon veg" title="Vegetarian"></span>
+                      <span class="diet-icon veg" role="img" aria-label="Vegetarian" title="Vegetarian"></span>
                       <h4>Heirloom Papdi Chaat</h4>
                       <span class="leader" aria-hidden="true"></span>
                       <span class="price">₹260</span>
@@ -142,9 +142,9 @@
                     <p class="item-desc">Crisp wheat wafers, whipped saffron yogurt, roasted chickpeas, ruby pomegranate, mint &amp; date-tamarind chutneys.</p>
                     <span class="item-note">House favourite</span>
                   </li>
- <li class="menu-item">
+                  <li class="menu-item">
                     <div class="item-top">
-                      <span class="diet-icon veg" title="Vegetarian"></span>
+                      <span class="diet-icon veg" role="img" aria-label="Vegetarian" title="Vegetarian"></span>
                       <h4>Smoked Corn &amp; Chilli Pakora</h4>
                       <span class="leader" aria-hidden="true"></span>
                       <span class="price">₹240</span>
@@ -154,7 +154,7 @@
 
                   <li class="menu-item">
                     <div class="item-top">
-                      <span class="diet-icon veg" title="Vegetarian"></span>
+                      <span class="diet-icon veg" role="img" aria-label="Vegetarian" title="Vegetarian"></span>
                       <h4>Tandoori Broccoli Malai</h4>
                       <span class="leader" aria-hidden="true"></span>
                       <span class="price">₹320</span>
@@ -164,7 +164,7 @@
 
                   <li class="menu-item">
                     <div class="item-top">
-                      <span class="diet-icon nonveg" title="Non-Vegetarian"></span>
+                      <span class="diet-icon nonveg" role="img" aria-label="Non-Vegetarian" title="Non-Vegetarian"></span>
                       <h4>Ghee Roast Chicken Bites</h4>
                       <span class="leader" aria-hidden="true"></span>
                       <span class="price">₹390</span>
@@ -175,9 +175,9 @@
 
                   <li class="menu-item">
                     <div class="item-top">
-                      <span class="diet-icon nonveg" title="Non-Vegetarian"></span>
+                      <span class="diet-icon nonveg" role="img" aria-label="Non-Vegetarian" title="Non-Vegetarian"></span>
                       <h4>Galouti Slider Duo</h4>
-                       <span class="leader" aria-hidden="true"></span>
+                      <span class="leader" aria-hidden="true"></span>
                       <span class="price">₹420</span>
                     </div>
                     <p class="item-desc">Melt-in-the-mouth spiced lamb patties tucked into warm saffron brioche with pickled red onion and mint aioli.</p>
@@ -191,7 +191,7 @@
           <article class="menu-category" data-category="mains" id="mains">
             <div class="category-layout reverse">
               <div class="category-media">
-                <img src="assets/mains.jpg" alt="Smoky paneer tikka masala and black dal makhani in dark stoneware bowls with blistered butter garlic naan">
+                <img src="assets/mains.jpg" loading="lazy" alt="Smoky paneer tikka masala and black dal makhani in dark stoneware bowls with blistered butter garlic naan">
               </div>
 
               <div class="category-content">
@@ -203,7 +203,7 @@
                 <ul class="menu-list">
                   <li class="menu-item">
                     <div class="item-top">
-                      <span class="diet-icon veg" title="Vegetarian"></span>
+                      <span class="diet-icon veg" role="img" aria-label="Vegetarian" title="Vegetarian"></span>
                       <h4>18-Hour Dal Hearth</h4>
                       <span class="leader" aria-hidden="true"></span>
                       <span class="price">₹440</span>
@@ -213,7 +213,7 @@
                   </li>
                   <li class="menu-item">
                     <div class="item-top">
-                      <span class="diet-icon veg" title="Vegetarian"></span>
+                      <span class="diet-icon veg" role="img" aria-label="Vegetarian" title="Vegetarian"></span>
                       <h4>Charcoal Paneer Tikka Masala</h4>
                       <span class="leader" aria-hidden="true"></span>
                       <span class="price">₹460</span>
@@ -223,7 +223,7 @@
 
                   <li class="menu-item">
                     <div class="item-top">
-                      <span class="diet-icon nonveg" title="Non-Vegetarian"></span>
+                      <span class="diet-icon nonveg" role="img" aria-label="Non-Vegetarian" title="Non-Vegetarian"></span>
                       <h4>Old Delhi Butter Chicken</h4>
                       <span class="leader" aria-hidden="true"></span>
                       <span class="price">₹520</span>
@@ -234,7 +234,7 @@
 
                   <li class="menu-item">
                     <div class="item-top">
-                      <span class="diet-icon veg" title="Vegetarian"></span>
+                      <span class="diet-icon veg" role="img" aria-label="Vegetarian" title="Vegetarian"></span>
                       <h4>Jackfruit Dum Biryani</h4>
                       <span class="leader" aria-hidden="true"></span>
                       <span class="price">₹480</span>
@@ -244,7 +244,7 @@
 
                   <li class="menu-item">
                     <div class="item-top">
-                      <span class="diet-icon veg" title="Vegetarian"></span>
+                      <span class="diet-icon veg" role="img" aria-label="Vegetarian" title="Vegetarian"></span>
                       <h4>Sourdough Butter Garlic Naan</h4>
                       <span class="leader" aria-hidden="true"></span>
                       <span class="price">₹110</span>
@@ -260,7 +260,7 @@
           <article class="menu-category" data-category="desserts" id="desserts">
             <div class="category-layout">
               <div class="category-media">
-                <img src="assets/desserts.jpg" alt="Cardamom pistachio gulab jamun tart topped with rose petals beside a steaming cup of masala chai">
+                <img src="assets/desserts.jpg" loading="lazy" alt="Cardamom pistachio gulab jamun tart topped with rose petals beside a steaming cup of masala chai">
               </div>
 
               <div class="category-content">
@@ -272,7 +272,7 @@
                 <ul class="menu-list">
                   <li class="menu-item">
                     <div class="item-top">
-                      <span class="diet-icon veg" title="Vegetarian"></span>
+                      <span class="diet-icon veg" role="img" aria-label="Vegetarian" title="Vegetarian"></span>
                       <h4>Gulab Jamun Pistachio Tart</h4>
                       <span class="leader" aria-hidden="true"></span>
                       <span class="price">₹340</span>
@@ -283,7 +283,7 @@
 
                   <li class="menu-item">
                     <div class="item-top">
-                      <span class="diet-icon veg" title="Vegetarian"></span>
+                      <span class="diet-icon veg" role="img" aria-label="Vegetarian" title="Vegetarian"></span>
                       <h4>Saffron Rabri Panna Cotta</h4>
                       <span class="leader" aria-hidden="true"></span>
                       <span class="price">₹290</span>
@@ -293,17 +293,17 @@
 
                   <li class="menu-item">
                     <div class="item-top">
-                      <span class="diet-icon veg" title="Vegetarian"></span>
+                      <span class="diet-icon veg" role="img" aria-label="Vegetarian" title="Vegetarian"></span>
                       <h4>Warm Jaggery Brownie</h4>
                       <span class="leader" aria-hidden="true"></span>
                       <span class="price">₹310</span>
                     </div>
                     <p class="item-desc">70% Idukki dark chocolate brownie sweetened with organic gur, paired with smoked vanilla bean ice cream.</p>
-                     </li>
+                  </li>
 
                   <li class="menu-item">
                     <div class="item-top">
-                      <span class="diet-icon veg" title="Vegetarian"></span>
+                      <span class="diet-icon veg" role="img" aria-label="Vegetarian" title="Vegetarian"></span>
                       <h4>Malai Kulfi Affogato</h4>
                       <span class="leader" aria-hidden="true"></span>
                       <span class="price">₹270</span>
@@ -327,7 +327,7 @@
                 <ul class="menu-list">
                   <li class="menu-item">
                     <div class="item-top">
-                      <span class="diet-icon veg" title="Vegetarian"></span>
+                      <span class="diet-icon veg" role="img" aria-label="Vegetarian" title="Vegetarian"></span>
                       <h4>Kulhad Masala Chai</h4>
                       <span class="leader" aria-hidden="true"></span>
                       <span class="price">₹140</span>
@@ -336,7 +336,7 @@
                   </li>
                   <li class="menu-item">
                     <div class="item-top">
-                      <span class="diet-icon veg" title="Vegetarian"></span>
+                      <span class="diet-icon veg" role="img" aria-label="Vegetarian" title="Vegetarian"></span>
                       <h4>Kesar Badam Milk (Hot or Chilled)</h4>
                       <span class="leader" aria-hidden="true"></span>
                       <span class="price">₹190</span>
@@ -345,7 +345,7 @@
                   </li>
                   <li class="menu-item">
                     <div class="item-top">
-                      <span class="diet-icon veg" title="Vegetarian"></span>
+                      <span class="diet-icon veg" role="img" aria-label="Vegetarian" title="Vegetarian"></span>
                       <h4>Jaggery Filter Kaapi</h4>
                       <span class="leader" aria-hidden="true"></span>
                       <span class="price">₹170</span>
@@ -357,7 +357,7 @@
                 <ul class="menu-list">
                   <li class="menu-item">
                     <div class="item-top">
-                      <span class="diet-icon veg" title="Vegetarian"></span>
+                      <span class="diet-icon veg" role="img" aria-label="Vegetarian" title="Vegetarian"></span>
                       <h4>Kokum &amp; Mint Fizz</h4>
                       <span class="leader" aria-hidden="true"></span>
                       <span class="price">₹180</span>
@@ -366,7 +366,7 @@
                   </li>
                   <li class="menu-item">
                     <div class="item-top">
-                      <span class="diet-icon veg" title="Vegetarian"></span>
+                      <span class="diet-icon veg" role="img" aria-label="Vegetarian" title="Vegetarian"></span>
                       <h4>Smoked Aam Panna</h4>
                       <span class="leader" aria-hidden="true"></span>
                       <span class="price">₹180</span>
@@ -375,7 +375,7 @@
                   </li>
                   <li class="menu-item">
                     <div class="item-top">
-                      <span class="diet-icon veg" title="Vegetarian"></span>
+                      <span class="diet-icon veg" role="img" aria-label="Vegetarian" title="Vegetarian"></span>
                       <h4>Spiced Tamarind Cold Brew</h4>
                       <span class="leader" aria-hidden="true"></span>
                       <span class="price">₹210</span>
@@ -390,7 +390,7 @@
         </div>
       </div>
     </section>
-     <!-- ==================== STORY SECTION ==================== -->
+    <!-- ==================== STORY SECTION ==================== -->
     <section class="story-section" id="story">
       <div class="container story-grid">
         <div class="story-heading">
@@ -425,7 +425,8 @@
         </div>
       </div>
     </section>
-<!-- ==================== VISIT & RESERVE SECTION ==================== -->
+
+    <!-- ==================== VISIT & RESERVE SECTION ==================== -->
     <section class="visit-section" id="visit">
       <div class="container visit-grid">
         <div class="visit-info">
@@ -464,14 +465,14 @@
             <div class="form-row">
               <div class="form-group">
                 <label for="guest-name">Full Name</label>
-                <input type="text" id="guest-name" name="name" placeholder="Aarav Sharma" required>
+                <input type="text" id="guest-name" name="name" placeholder="Aarav Sharma" autocomplete="name" required>
               </div>
               <div class="form-group">
                 <label for="guest-phone">Phone Number</label>
-                <input type="tel" id="guest-phone" name="phone" placeholder="+91 98765 43210" required>
+                <input type="tel" id="guest-phone" name="phone" placeholder="+91 98765 43210" autocomplete="tel" required>
               </div>
             </div>
- <div class="form-row">
+            <div class="form-row">
               <div class="form-group">
                 <label for="res-date">Date</label>
                 <input type="date" id="res-date" name="date" required>
@@ -504,7 +505,8 @@
     </section>
 
   </main>
-<!-- ==================== FOOTER ==================== -->
+
+  <!-- ==================== FOOTER ==================== -->
   <footer class="site-footer">
     <div class="container footer-inner">
       <div class="footer-brand">
